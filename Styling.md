@@ -35,6 +35,23 @@ mkdir -p app/design/frontend/<VENDOR>/<THEME>/Mooore_WordpressIntegrationCms
 cp -r vendor/mooore/magento2-module-wordpress-integration-cms/view/frontend/styles/ app/design/frontend/<VENDOR>/<THEME>/Mooore_WordpressIntegrationCms/styles
 ```
 
+Remove the `gutenberg.scss` file
+And copy the `gutenberg.scss.sample` to your theme styles folder with the name `gutenberg.scss`.
+
+Add the layout `cms_wp_content.xml` to your theme override version and add the follwing code.
+
+```xml
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <!-- NOTE this needs to be the same path -->
+        <remove src="Mooore_WordpressIntegrationCms::css/gutenberg.css" />
+        <!-- Load SCSS version -->
+        <css src="css/gutenberg.css" />
+    </head>
+</page>
+```
+
 ## LESS (Magento)
 
 The LESS version is not available via the traditional options, as we feel you must not load the styles on all pages.
