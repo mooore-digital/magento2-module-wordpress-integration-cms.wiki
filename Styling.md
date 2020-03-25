@@ -7,7 +7,7 @@ Add a SCSS/LESS file to your theme.
 And hook the styles from your theme to the classes used by gutenberg.
 To have your styles work with the gutenberg styles.
 
-Sample for the button styles.
+Base sample for some theme specific styles.
 
 ```scss
 // File: _gutenberg-extend.scss
@@ -20,6 +20,20 @@ a.wp-block-file__button,
 .kt-button {
     @include lib-button();
     @include lib-button-primary();
+}
+
+.wp-block-group.has-background {
+    padding: 1.5rem;
+}
+
+.has-primary-background-color {
+    background-color: $color-theme;
+    color: $color-on-theme;
+}
+
+.has-accent-background-color {
+    background-color: $color-accent;
+    color: $color-on-accent;
 }
 ```
 
