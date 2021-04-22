@@ -1,1 +1,3 @@
-Welcome to the magento2-module-wordpress-integration-cms wiki!
+# Welcome to the Magento2 module Wordpress Integration Cms wiki!
+
+This contains more in dept instructions on how to use this module.
